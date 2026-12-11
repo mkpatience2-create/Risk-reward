@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Risk & Reward — High Risk. High Rewards.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span>♛</span> Your next great match is one move away. <a href="#games">Explore games →</a></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Risk and Reward home">
+      <span class="brand-mark"><span>♛</span><b>R</b></span>
+      <span class="brand-copy"><strong>Risk <i>&</i> Reward</strong><small>HIGH RISK. HIGH REWARDS.</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav">
+      <a href="#home" class="active">Home</a><a href="#games">Games</a><a href="#about">About</a><a href="#community">Community</a><a href="#support">Customer Service</a>
+    </nav>
+    <div class="header-actions"><button class="btn btn-quiet" data-toast="Login is a demo interaction.">Login</button><button class="btn btn-pink" data-toast="Welcome! Sign-up flow can be connected to your backend.">Sign Up <span>↗</span></button></div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> THE BOARD GAME ARENA</div>
+        <h1>High Risk.<br><span>High Rewards.</span></h1>
+        <p class="hero-lead">Play bold. Think smart. Win big.</p>
+        <p class="hero-text">Bring your best strategy to the table. Challenge friends, discover classic board games and make every move count.</p>
+        <div class="hero-actions"><a class="btn btn-pink btn-large" href="#games">Start Playing <span>→</span></a><a class="btn btn-outline btn-large" href="#games">Explore Games</a></div>
+        <div class="hero-proof"><div class="proof-avatars"><span>♟</span><span>♛</span><span>♞</span><span>♟</span></div><div><strong>Good games. Great company.</strong><small>Find your people and play your way.</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <img src="assets/hero-game-art.png" alt="Gold crown, dice, chess knight, playing cards and emerald and pink game pawns">
+        <div class="floating-tag tag-top"><span>✦</span> PLAY WITH PURPOSE</div>
+        <div class="floating-tag tag-bottom"><b>♛</b><span>Make your next move legendary</span></div>
+      </div>
+      <div class="hero-ribbon"><span>♛</span> STRATEGY <i>•</i> SKILL <i>•</i> COMMUNITY <i>•</i> REWARDS <span>♛</span></div>
+    </section>
+
+    <section class="trust-strip section-wrap">
+      <div><span class="trust-icon">♧</span><b>Fair Play</b><small>Play with respect</small></div>
+      <div><span class="trust-icon">♢</span><b>Classic Games</b><small>Timeless competition</small></div>
+      <div><span class="trust-icon">♛</span><b>Earn Recognition</b><small>Celebrate your wins</small></div>
+      <div><span class="trust-icon">♡</span><b>Great Community</b><small>Play together</small></div>
+    </section>
+
+    <section class="section-wrap section-block" id="games">
+      <div class="section-heading"><div><div class="eyebrow">PICK YOUR CHALLENGE</div><h2>Find your <span>game.</span></h2><p>From friendly classics to tactical showdowns, there is a seat at the table for you.</p></div><a class="text-link" href="#games-grid">View all games <span>→</span></a></div>
+      <div class="game-grid" id="games-grid">
+        <article class="game-card"><div class="game-art ludo-art"><div class="ludo-board"><span>●</span><span>●</span><span>●</span><span>●</span><b>✦</b></div><span class="art-caption">ROLL. MOVE. WIN.</span></div><div class="game-info"><div><h3>Ludo</h3><p>Bring your pieces home first.</p></div><span class="game-number">01</span></div><button class="btn btn-pink btn-card" data-game="Ludo">Play Now <span>→</span></button></article>
+        <article class="game-card"><div class="game-art chess-art"><div class="chess-pieces">♜ ♞ ♝ ♛ ♚</div><span class="art-caption">THINK THREE MOVES AHEAD</span></div><div class="game-info"><div><h3>Chess</h3><p>Plan, adapt and outthink.</p></div><span class="game-number">02</span></div><button class="btn btn-pink btn-card" data-game="Chess">Play Now <span>→</span></button></article>
+        <article class="game-card"><div class="game-art checkers-art"><div class="checker-board"></div><span class="art-caption">EVERY MOVE MATTERS</span></div><div class="game-info"><div><h3>Checkers</h3><p>Simple to learn. Hard to master.</p></div><span class="game-number">03</span></div><button class="btn btn-pink btn-card" data-game="Checkers">Play Now <span>→</span></button></article>
+        <article class="game-card"><div class="game-art twelve-art"><div class="twelve-board"><span>● ● ●</span><span>● ● ●</span><span>● ● ●</span></div><span class="art-caption">OWN THE BOARD</span></div><div class="game-info"><div><h3>12 Men</h3><p>Capture space. Control play.</p></div><span class="game-number">04</span></div><button class="btn btn-pink btn-card" data-game="12 Men">Play Now <span>→</span></button></article>
+        <article class="game-card"><div class="game-art lucky-art"><div class="number-balls"><span>7</span><span>3</span><span>8</span><span>2</span></div><span class="art-caption">TEST YOUR LUCK</span></div><div class="game-info"><div><h3>Lucky Number</h3><p>Pick your number and play.</p></div><span class="game-number">05</span></div><button class="btn btn-pink btn-card" data-game="Lucky Number">Play Now <span>→</span></button></article>
+        <article class="game-card all-games-card"><div class="all-games-art"><div class="big-crown">♛</div><div class="mini-dice">⚄ ⚅</div><strong>YOUR NEXT<br>FAVOURITE GAME<br>AWAITS.</strong></div><div class="game-info"><div><h3>More to explore</h3><p>Discover the full game collection.</p></div><span class="game-number">06</span></div><button class="btn btn-green btn-card" data-toast="More games can be added to the game library.">View All Games <span>→</span></button></article>
+      </div>
+    </section>
+
+    <section class="community-band section-wrap" id="community">
+      <div class="community-graphic"><div class="people-pawns"><span>♟</span><span>♟</span><span>♟</span><span>♟</span><span>♟</span></div><div class="chat-bubble">LET'S PLAY! <i>✦</i></div></div>
+      <div class="community-copy"><div class="eyebrow">BETTER TOGETHER</div><h2>Your people.<br><span>Your game.</span></h2><p>Find players who love the same games you do. Join a community, share strategies and turn a quick match into a great connection.</p><a href="#community-tools" class="btn btn-pink">Explore Communities <span>→</span></a></div>
+      <div class="community-stats"><div><strong>01</strong><small>Find your crew</small></div><div><strong>02</strong><small>Play your way</small></div><div><strong>03</strong><small>Celebrate together</small></div></div>
+    </section>
+
+    <section class="rewards-band section-wrap" id="rewards">
+      <div class="reward-copy"><div class="eyebrow light-eyebrow">EVERY MOVE COUNTS</div><h2>Play bold.<br>Earn your <span>glory.</span></h2><p>Celebrate milestones, collect achievements and let your progress tell the story of every match.</p><a href="#dashboard" class="btn btn-white">Discover Rewards <span>→</span></a></div>
+      <div class="reward-display"><div class="reward-medal medal-one">★<small>TOP PLAYER</small></div><div class="reward-trophy">🏆</div><div class="reward-medal medal-two">♛<small>STRATEGIST</small></div><div class="gift-stack">🎁<span>✦</span></div></div>
+    </section>
+
+    <section class="section-wrap section-block" id="dashboard">
+      <div class="section-heading"><div><div class="eyebrow">YOUR PLAYER SPACE</div><h2>Ready when <span>you are.</span></h2><p>A preview of your personal player dashboard.</p></div><span class="demo-pill">INTERACTIVE PREVIEW</span></div>
+      <div class="dashboard">
+        <aside class="dash-sidebar"><div class="dash-user"><div class="avatar">PK</div><strong>PlayerKing</strong><small>Level 12 · Strategist</small></div><a class="selected" href="#dashboard">▦ Dashboard</a><a href="#games">♟ My Games</a><a href="#wallet">▣ Wallet</a><a href="#rewards">♛ Rewards</a><a href="#profile">◉ Profile</a><a href="#support">? Help & Support</a></aside>
+        <div class="dash-main">
+          <div class="dash-welcome"><div><div class="eyebrow">PLAYER DASHBOARD</div><h3>Welcome back, PlayerKing!</h3><p>Make today a winning day.</p></div><span class="online-dot">● Online</span></div>
+          <div class="wallet-card" id="wallet"><div><small>WALLET BALANCE</small><strong>R 2,450.00</strong><span class="wallet-note">Your demo balance</span></div><div class="wallet-actions"><button class="btn btn-pink" data-toast="Recharge flow is ready to connect to a payment provider.">Recharge</button><button class="btn btn-green" data-toast="Withdrawals require a verified wallet backend.">Withdraw</button></div></div>
+          <div class="dash-columns"><div class="dash-panel"><div class="panel-title"><h4>Recent Games</h4><a href="#games">View all</a></div><div class="activity-row"><span class="activity-icon">🎲</span><div><b>Ludo</b><small>Today · 14:20</small></div><strong class="win">+R50.00</strong></div><div class="activity-row"><span class="activity-icon">♟</span><div><b>Chess</b><small>Yesterday · 18:05</small></div><strong class="loss">−R20.00</strong></div><div class="activity-row"><span class="activity-icon">◉</span><div><b>Checkers</b><small>10 Dec · 16:40</small></div><strong class="win">+R20.00</strong></div></div>
+          <div class="dash-panel"><div class="panel-title"><h4>Upcoming Games</h4><a href="#schedule">Schedule</a></div><div class="upcoming-row"><span class="upcoming-piece">♛</span><div><b>Chess rematch</b><small>Today · 19:00</small></div><span class="status-tag">Soon</span></div><div class="upcoming-row"><span class="upcoming-piece">🎲</span><div><b>Ludo night</b><small>Tomorrow · 18:30</small></div><span class="status-tag">Planned</span></div></div></div>
+          <div class="achievement-strip"><div><span>🏆</span><b>First Win</b></div><div><span>⭐</span><b>Top Player</b></div><div><span>♛</span><b>Game Master</b></div><div><span>🍀</span><b>Lucky Star</b></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap extra-pages" id="about">
+      <div class="extra-card about-card"><div class="extra-icon">♛</div><div class="eyebrow">OUR STORY</div><h2>Play. Compete.<br><span>Belong.</span></h2><p>Risk & Reward brings people together through the games they love. We celebrate strategy, skill, friendly competition and the joy of sharing a table — wherever you are.</p><a class="text-link" href="#support">Get to know us →</a></div>
+      <div class="extra-card community-card" id="community-tools"><div class="extra-icon">♟</div><div class="eyebrow">COMMUNITIES</div><h2>Find your <span>people.</span></h2><p>Connect with fellow players, discover shared interests and build a community around your favourite games.</p><button class="btn btn-pink" data-toast="Community discovery and group creation can be connected to your backend.">Find a Community →</button></div>
+      <div class="extra-card schedule-card" id="schedule"><div class="extra-icon">◷</div><div class="eyebrow">PLAN YOUR NEXT MATCH</div><h2>Game <span>Scheduling.</span></h2><form id="schedule-form"><label>Choose a game<select required><option value="">Select a game</option><option>Ludo</option><option>Chess</option><option>Checkers</option><option>12 Men</option><option>Lucky Number</option></select></label><div class="form-row"><label>Date<input type="date" required></label><label>Time<input type="time" required></label></div><button class="btn btn-pink" type="submit">Create Match Code →</button><p class="form-result" id="schedule-result" aria-live="polite"></p></form></div>
+      <div class="extra-card profile-card" id="profile"><div class="extra-icon">◉</div><div class="eyebrow">PLAYER PROFILE</div><h2>Your game.<br><span>Your progress.</span></h2><div class="profile-metrics"><div><strong>150</strong><small>Games played</small></div><div><strong>68%</strong><small>Win rate</small></div><div><strong>12</strong><small>Achievements</small></div></div><button class="btn btn-outline" data-toast="Profile editing can be connected to your account system.">Manage Profile</button></div>
+      <div class="extra-card support-card" id="support"><div class="extra-icon">♡</div><div class="eyebrow">WE'RE HERE TO HELP</div><h2>Customer <span>Service.</span></h2><p>Need a hand? Find answers to common questions or reach the support team.</p><details><summary>How do I join a game?</summary><p>Choose a game from the library and use its Play Now action to begin the connected game flow.</p></details><details><summary>How do wallet actions work?</summary><p>Wallet deposits and withdrawals need a secure payment and account backend before they can process real funds.</p></details><details><summary>How do I contact support?</summary><p>Add your official support email and contact channels when the platform backend is configured.</p></details></div>
+      <div class="extra-card rewards-card"><div class="extra-icon">🏆</div><div class="eyebrow">RECOGNISE EVERY WIN</div><h2>Rewards & <span>Achievements.</span></h2><p>Track your milestones, celebrate your best matches and showcase the badges you have earned.</p><div class="badge-row"><span>★</span><span>♛</span><span>✦</span><span>♞</span></div><a href="#dashboard" class="text-link">See player achievements →</a></div>
+    </section>
+
+    <section class="final-cta section-wrap"><div class="cta-crown">♛</div><div><div class="eyebrow light-eyebrow">THE TABLE IS YOURS</div><h2>Make your next move <span>count.</span></h2><p>High Risk. High Rewards. Your game starts here.</p></div><a href="#games" class="btn btn-white btn-large">Explore Games <span>→</span></a></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark"><span>♛</span><b>R</b></span><span class="brand-copy"><strong>Risk <i>&</i> Reward</strong><small>HIGH RISK. HIGH REWARDS.</small></span></a><p>Play boldly. Think strategically.<br>Celebrate every move.</p><div class="footer-links"><a href="#games">Games</a><a href="#about">About</a><a href="#community">Community</a><a href="#support">Customer Service</a></div><div class="socials"><a href="#home" aria-label="Instagram">◎</a><a href="#home" aria-label="Facebook">f</a><a href="#home" aria-label="X">𝕏</a></div></div><div class="footer-bottom"><span>© 2026 Risk & Reward. All rights reserved.</span><span>Play fair. Play together.</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
